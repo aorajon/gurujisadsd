@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>EARN GURU Bhai</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2307984103061927');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2307984103061927&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            background: #000000;
+        }
+
+        body {
+            min-height: 100dvh;
+            background: #000000;
+            color: #ffffff;
+            font-family: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        main {
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+        }
+
+        .container {
+            width: 100%;
+            max-width: 360px;
+            padding: 36px 24px 30px;
+            background: #0a0a0a;
+            border: 1px solid #1e1e1e;
+            border-radius: 20px;
+            text-align: center;
+            animation: fadeIn 0.5s ease both;
+        }
+
+        .profile-wrap {
+            width: 118px;
+            height: 118px;
+            margin: 0 auto 22px;
+            padding: 3px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #ff3b30, #8a0000);
+        }
+
+        .profile-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 25px;
+            background: #000000;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: clamp(28px, 8vw, 34px);
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            line-height: 1.15;
+            margin-bottom: 26px;
+            word-break: break-word;
+        }
+
+        .cta-btn {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 58px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            border: none;
+            border-radius: 14px;
+            cursor: pointer;
+            color: #ffffff;
+            text-decoration: none;
+            font-family: inherit;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            background: linear-gradient(90deg, #ff2e2e 0%, #d40000 55%, #8f0000 100%);
+            box-shadow: 0 8px 24px rgba(220, 0, 0, 0.35);
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .cta-btn::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -60%;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+            transform: skewX(-22deg);
+            animation: sweep 3.2s ease-in-out infinite;
+        }
+
+        .cta-btn:hover {
+            box-shadow: 0 10px 30px rgba(255, 30, 30, 0.5);
+        }
+
+        .cta-btn:active {
+            transform: scale(0.97);
+        }
+
+        .cta-btn svg {
+            width: 21px;
+            height: 21px;
+            flex: none;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes sweep {
+            0%, 55% {
+                left: -60%;
+            }
+            100% {
+                left: 135%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+            }
+        }
+
+        @media (max-height: 600px) {
+            .container {
+                padding: 24px 20px;
+            }
+
+            .profile-wrap {
+                width: 96px;
+                height: 96px;
+                margin-bottom: 16px;
+            }
+
+            h1 {
+                margin-bottom: 18px;
+            }
+
+            .cta-btn {
+                height: 52px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section class="container">
+            <div class="profile-wrap">
+                <img src="guru.jpg" alt="EARN GURU Bhai" width="118" height="118" loading="eager" decoding="async" />
+            </div>
+
+            <h1>EARN GURU Bhai</h1>
+
+            <a href="https://t.me/Earning_guriji" class="cta-btn" id="btnJoin1" target="_blank" rel="noopener"
+                onclick="fbq('track', 'Subscribe');">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-3 10H7v-2h10v2Zm0-3H7V7h10v2Z" />
+                </svg>
+                <span>Send a Message</span>
+            </a>
+        </section>
+    </main>
+
+    <script>
+        setTimeout(function () {
+            window.location.href = "https://t.me/Earning_guriji";
+        }, 10000);
+    </script>
+</body>
+
+</html>
